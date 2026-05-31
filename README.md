@@ -2,6 +2,8 @@
 
 Bu proje, Discord üzerinde **Legal / Ticket / Mesai / Başvuru / Mazeret** gibi süreçleri yöneten bir bot uygulamasıdır. Kod yapısı; komutlar (`/src/commands`), event handler’lar (`/src/events`) ve yardımcı fonksiyonlar (`/src/functions`) şeklinde modülerdir.
 
+Güncellemeler gelmeye devam edecektir, her tür hata veya sorun için bana ulaşmaktan çekilmeyin. Gerekli iletişim bilgilerim GitHub profilim içerisinde mevcuttur ancak discord hesabım **6biq**'dir. Benim adım ile sizden bir yetki talebi asla **gelmez.**.
+
 ---
 
 ## Özellikler
@@ -16,6 +18,8 @@ Bu proje, Discord üzerinde **Legal / Ticket / Mesai / Başvuru / Mazeret** gibi
 
 ## Kurulum
 
+
+Lütfen kurulum yaparken bana discorddan ulaşın, botun kullanıldığı sunucuları takip etmek ve gözlemlemek istiyorum. Kullanırken bana haber verirseniz süper olur.
 ### 1) Node.js
 Projeyi çalıştırmadan önce Node.js’in yüklü olduğundan emin olun.
 
@@ -94,5 +98,5 @@ node squid.js
 
 ## Lisans
 
-Projenin MIT lisansı bulunmaktadır.
+Projenin MIT lisansı bulunmaktadır. Bot farklı kişiler tarafından geliştirilmeye kapalıdır. Yalnızca GitHub üzerinden change ekleyebilirsiniz. Botların yapım aşamasına dahil olmak isteyenlerin bana discord üzerinden ulaşması gerekir.
 
