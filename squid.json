@@ -1,0 +1,144 @@
+{
+    "botSettings": {
+        "token": "",
+        "ServerID": "",
+        "clientID": "",
+        "durum": "dnd",
+        "oynuyor": "Park Ranger <3 squiddev"
+    },
+
+        "rol": {
+            "kayıtlı": "",
+            "kayıtsız": "",
+            "inaktif": "",
+            "yonetici": "",
+            "ekip": ["", "", "", ""]
+        },
+
+
+        "kanal": {
+            "hatakanali": "",
+            "ozelodakategori": "",
+            "ozeloda": "",
+            "rollog": "",
+            "mazeretlog": ""
+        },
+
+        "leaderboard": {
+            "mesai": ""
+        },
+
+
+
+
+        "ticket": {
+            "kategori": {
+                "ticketkategori": ""
+            },
+            "yetkili": {
+                "ticket": ""
+            },
+            "transcriptsChannelId": "",
+    
+            "menuayarlari": {
+                "mesaj": " 'Ticket Açmak İçin Aşağıdan Kategori Seçiniz. \n\n```Şikayetleriniz,\nÖneri/İstekleriniz,\nYaşadığınız sorunlar hakkında buradan yardım alabilirsin!``` \n\n> __Gereksiz Yere Ticket Açanlara İşlem Uygulanacaktır.__' ",
+                "menuplaceholder": " Ticket Açmak İçin Kategori Seçiniz.",
+                "birseceneklabel": "Destek, Bug & Teknik Sorunlar",
+                "birsecenekemoji": "🔧",
+                "birsecenekaciklama": "Destek için ticket oluştur!",
+                "ikiseceneklabel": "Oyun içi sorunlar, Rol hataları",
+                "ikisecenekemoji": "🎮",
+                "ikisecenekaciklama": "IC / OOC Sorunlar için ticket oluştur!",
+                "ucseceneklabel": "Başka Bir Sorun Belirt.",
+                "ucsecenekemoji": "📝",
+                "ucsecenekaciklama": "Başka bir sorununu kendini ifade ederek belirt.",
+                "dortseceneklabel": "Diğer Kategoriler",
+                "dortsecenekemoji": "📂",
+                "dortsecenekaciklama": "Deneme",
+                "icmesaj": " ```> Eğer video kaydınız yoksa bir görsele veya sizin anlatımınıza göre işlem yapılamaz. \n > **Video kayıtı zorunludur!** \n > **Sorununuzu direkt belirtiniz.** \n > Yetkililerimiz sizinle kısa süre içerisinde ilgilenicektir.``` "
+            },
+
+            "mesajlar": {
+                "katalog": "Hoşgeldiniz Bilgilendirme :  Ödeme Yöntemleri  \n - Papara \n - Bütün Bankacılıklar | iban \n__Yetkililerimi 15 20 Dakkika İçerisinde Döneceketir__  \n - 5 Dakika İçinde Müşteriden Cevap Gelmezse Ticket Kapancaktır \n Forma fiyatları:\n - 10 Adet 150 ₺  \n- 24 Adet 250 ₺ \n Bütün Hileler 200 ₺  \n Almayacaksanız Bilgilendirin Yoksa Ticket Kapatılır \n Welcome Information: Payment Methods \n Papara \n All Banking \n My Officials Will Return Within 15 20 Minutes \n If There Is No Response From The Customer Within 5 Minutes, The Ticket Will Be Closed"
+            }
+        },
+
+
+
+
+    "mesai": {
+        "ekip": {
+            "photograph": "https://pbs.twimg.com/media/EoCfpamXcAA2CdD.jpg:large"
+        },
+        "menuayarlari": {
+            "mesaj": " Alttaki menüden mesaiye girebilirsiniz. \n\n```Mesaiye girdikten 2 saat sonra kontrol için bildirim alacaksınız. ``` \n\n> __Mesai kontrolü başarısız olanlara yaptırım uygulanacaktır..__ ",
+            "menuplaceholder": " Mesai işlemleri için tıklayınız..",
+            "birseceneklabel": "Mesai'ye gir",
+            "birsecenekemoji": "🟢",
+            "birsecenekaciklama": "Mesaiye girmeniz için seçmeniz gereken seçenek.",
+            "ikiseceneklabel": "Mesai kontrol",
+            "ikisecenekemoji": "🔍",
+            "ikisecenekaciklama": "Mesai kontrol etmek için seçmeniz gereken seçenek.",
+            "ucseceneklabel": "Mesai çıkış",
+            "ucsecenekemoji": "🔴",
+            "ucsecenekaciklama": "mesaiden çıkmanız için seçmeniz gereken seçenek.",
+            "dortseceneklabel": "Tüm Mesailerim",
+            "dortsecenekemoji": "📊",
+            "dortsecenekaciklama": "Şuan'a kadar yaptığınız tüm mesailer"
+        },
+
+        "yetkilimenuayarlari": {
+            "mesaj": " **Alttaki menüden memurları yönetebilirsiniz.** \n\n```Memurların her türlü kontrolünü buradan yapabilirsiniz.``` \n\n> __Yaptığınız şeyler kişilerin mesaisini etkiler.__ ",
+            "menuplaceholder": " Memurları Yönetmek için tıklayınız..",
+            "birseceneklabel": "Memuru Mesai'ye sok",
+            "birsecenekemoji": "➕",
+            "birsecenekaciklama": "Memurları zorla mesaiye sokarsınız.",
+            "ikiseceneklabel": "Memur Mesai kontrol'ü",
+            "ikisecenekemoji": "✅",
+            "ikisecenekaciklama": "Memurların mesailerini kontrol edersiniz.",
+            "ucseceneklabel": "Memur Mesaiden çıkart",
+            "ucsecenekemoji": "➖",
+            "ucsecenekaciklama": "mesaiden çıkmanız için seçmeniz gereken seçenek.",
+            "dortseceneklabel": "Mesaideki memurları gör.",
+            "dortsecenekemoji": "👥",
+            "dortsecenekaciklama": "Aktif mesaideki tüm memurları görüsünüz.",
+            "besseceneklabel": "Memurun tüm mesailerini gör.",
+            "bessecenekemoji": "📋",
+            "bessecenekaciklama": "ID'sını girdiğiniz memurun tüm mesailerini görürsünüz."
+        }
+    },
+
+    
+    "basvuru": {
+        "birincisoru": "Kendinizi tanıtın",
+        "birincisoruplace": "isim - yaş - il",
+        "ikincisoru": "Aktiflik Süreniz",
+        "ikincisorusoruplace": "Gün içerisinde aktif olabildiğiniz süre?",
+        "ucuncusoru": "Legal Rol Bilgin",
+        "ucuncusoruplace": "Teste tabi tutulucaksınız. ona göre doldurun.",
+        "dorduncusoru": "Fivem Saatiniz ve oynadığınız sunucular",
+        "dorduncusoruplace": "Teste tabi tutulucaksınız. ona göre doldurun.",
+        "besincisoru": "Legal birimine katıldığınız sunucular",
+        "besincisoruplace": "Teste tabi tutulucaksınız. ona göre doldurun."
+    },
+
+    "mazeret": {
+        "yetkiliKanali": "",
+        "onaySonucuKanali": "",
+        "sorusu": "Mazeret Nedeni (Detaylı Açıklama Yapınız)",
+        "sorusuPlace": "Mazeretinizin nedenini açıklayın...",
+        "tarihi": "Mazeret Tarihi",
+        "tarihi_place": "Mazereti girdiğiniz günün tarihi (23.04.1923 formatında giriniz.)",
+        "suresi": "Mazeret Süresi (Saat)",
+        "suresi_place": "Ör: 2 (2 saat mazeret)",
+        "sebep": "Mazeret Sebebi",
+        "sebep_place": "Ör: Hastalık, Ailevi durum, Acil iş vb.",
+        "aciklama": "Açıklama (Opsiyonel)",
+        "aciklama_place": "Ek açıklama yazabilirsiniz..."
+    },
+
+    "log": {
+        "rolguncelleme": true
+    }
+
+ }
